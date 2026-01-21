@@ -1,0 +1,8 @@
+node_modules/
+temp/
+output/
+venv/
+.DS_Store
+*.log
+.kiro/*
+.env

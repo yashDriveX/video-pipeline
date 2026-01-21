@@ -1,0 +1,18 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Install FFmpeg
+RUN apk add --no-cache ffmpeg
+
+# Copy package files and install dependencies
+COPY package*.json ./
+RUN npm ci --omit=dev
+
+# Copy application code
+COPY server ./server
+COPY assets ./assets
+
+ENV NODE_ENV=production
+
+CMD ["node", "server/worker.js"]

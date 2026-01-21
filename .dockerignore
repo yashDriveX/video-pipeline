@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+
+# Build outputs
+output/*
+temp/*
+!output/.gitkeep
+!temp/.gitkeep
+
+# Development files
+.git
+.gitignore
+.env
+.env.local
+*.md
+.vscode
+.kiro
+
+# Test files
+**/*.test.js
+**/__tests__
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Video generation (not needed in production)
+videogen
+vite.config*.ts
+tsconfig.json
+generate-video.js
+
+# Public assets (if not needed)
+public
